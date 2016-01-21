@@ -1,4 +1,7 @@
-# 面向吉他的乐理教程 Object to Guitar Music Theory
+# 面向吉他的乐理教程 
+
+***
+Object to Guitar Music Theory
 
 Welcome to the musical-guide-of-guitar wiki!
 这是一个很有野心的项目，
