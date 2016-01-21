@@ -1,9 +1,5 @@
 # 面向吉他的乐理教程 
 
-***
-Object to Guitar Music Theory
-
-Welcome to the musical-guide-of-guitar wiki!
 这是一个很有野心的项目，
 分享知识，站在Leaner的角度讲述。
 借助Github的平台让更多的人参与进来，
